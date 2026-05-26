@@ -14,7 +14,7 @@ public class AccountPrincipal implements UserDetails {
     public static final int AUTH_TYPE_NORMAL = 0;
     public static final int AUTH_TYPE_ADMIN = 1;
 
-    private transient Account account;
+    private Account account;
 
     public AccountPrincipal(Account account) {
         this.account = account;
